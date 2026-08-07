@@ -38,3 +38,18 @@ for i in range(2,6):
 
 for i in range(10):
     print("Executing Testcases")
+
+# Example 7
+
+for i in range(6):
+    print("Raj:", i)
+
+#Example 8
+
+for i in range(2,10,3):
+    print("Raje: ", i)
+
+#Example 9
+
+for banana in range(2,10):
+    print("Rajesh", banana)

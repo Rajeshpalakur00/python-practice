@@ -23,3 +23,11 @@ number = int(input("Enter your number: "))
 while count<number:
     print(count)
     count = count +2
+
+# Exercise
+
+number = int(input("Enter a number: "))
+count =  2
+while count<=number:
+    print(count)
+    count = count+1

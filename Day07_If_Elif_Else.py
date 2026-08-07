@@ -47,3 +47,15 @@ elif Salary >= 30000:
     print("Low")
 else:
     print("Lowest")
+
+#Example
+
+marks = int(input("Enter your marks: "))
+if marks >= 90:
+    print("Excellent")
+elif marks >=70:
+    print("good")
+elif marks >=50:
+    print("average")
+else:
+    print("Fail")

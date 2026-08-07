@@ -54,3 +54,18 @@ if Salary > 30000:
 else:
     print("Not Eligible")
 
+
+is_student = False
+if is_student:
+    print("Student Found")
+else:
+    print("Student not found")
+
+#Exercise 6
+
+Payment = input("Enter your payment")
+if Payment == 100:
+    print("correct Payment")
+else:
+    print("incorrect payment")
+

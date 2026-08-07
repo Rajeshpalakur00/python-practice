@@ -11,3 +11,11 @@ def vote_check():
 vote_check()
 
 
+# Parameter and Argument
+
+def greet(name):
+    print("Hello ", name)
+greet("Rajesh")
+greet("Raj")
+
+vote_check()

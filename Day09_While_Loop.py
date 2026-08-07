@@ -33,3 +33,11 @@ while count<=5:
     print(count)
     count = count +2
 print("End")
+
+#example 5
+
+password = ""
+
+while password != "admin":
+    password = input("Enter the password")
+print("Successful")

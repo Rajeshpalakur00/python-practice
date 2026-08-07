@@ -5,5 +5,5 @@ for i in range(2,21,2):
 
 # Odd numbers
 
-for i in range(1,100,3):
+for i in range(1,100,2):
     print (i)

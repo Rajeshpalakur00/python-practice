@@ -58,7 +58,7 @@ for user in users:
 
 users = ["User1", "User2", "User3"]
 for x in users:
-    print(users)
+    print(x)
 
 # Print individual values
 
